@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: 
+subtitle:
 
 profile:
   align: right
@@ -37,4 +37,3 @@ My research interests lie in developing and using numerical tools to understand 
 I also enjoy digging into the mechanics behind material behavior while staying committed to keeping my work open and accessible so it can help push science forward. For the sake of reproducibility, you can access the computational workflows of my papers, which are archived on open access platforms.
 
 I hope this webpage gives you a better picture of what I do. Thanks for stopping by! 🙏
-
