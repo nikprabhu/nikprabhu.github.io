@@ -1,0 +1,5 @@
+{% if include.logo %}
+  <div class="cv-logo">
+    <img src="{{ include.logo | prepend: '/assets/img/logos/' | relative_url }}" alt="{{ include.alt }} logo" loading="lazy">
+  </div>
+{% endif %}

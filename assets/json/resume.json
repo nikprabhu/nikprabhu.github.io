@@ -7,6 +7,7 @@
   "work": [
     {
       "name": "Department of Computer Science, KU Leuven",
+      "logo": "KU_Leuven_logo.svg",
       "position": "Postdoctoral Researcher",
       "location": "Leuven, Belgium",
       "url": "https://wms.cs.kuleuven.be/cs/english",
@@ -21,6 +22,7 @@
     },
     {
       "name": "IKEA Components AB",
+      "logo": "IKEA_logo.png",
       "position": "Master Thesis Student",
       "location": "Älmhult, Sweden",
       "startDate": "2020-01",
@@ -32,6 +34,7 @@
     },
     {
       "name": "Department of Management & Engineering, Linköping University",
+      "logo": "Linkoping_university_logo.png",
       "position": "Teaching and Lab Assistant (part time)",
       "location": "Linköping, Sweden",
       "startDate": "2019-09",
@@ -44,6 +47,7 @@
   "education": [
     {
       "institution": "Departments of Computer Science & Materials Engineering, KU Leuven",
+      "logo": "KU_Leuven_logo.svg",
       "location": "Leuven, Belgium",
       "url": "https://doi.org/10.5281/zenodo.17465716",
       "studyType": "Doctor of Engineering Science in Materials Engineering",
@@ -61,6 +65,7 @@
     },
     {
       "institution": "Linköping University",
+      "logo": "Linkoping_university_logo.png",
       "location": "Linköping, Sweden",
       "url": "https://liu.diva-portal.org/smash/record.jsf?pid=diva2%3A1471392",
       "studyType": "Master of Science in Mechanical Engineering",
@@ -76,6 +81,7 @@
     },
     {
       "institution": "NMAM Institute of Technology",
+      "logo": "NMAMIT_logo.png",
       "location": "Karnataka, India",
       "studyType": "Bachelor of Engineering in Mechanical Engineering",
       "area": "Thesis: Design and Fabrication of a Tilting Steering Mechanism for Adapted Automobiles",
@@ -128,11 +134,13 @@
     {
       "title": "Merit Scholarship (50% tuition fee waiver)",
       "awarder": "Linköping University",
+      "logo": "Linkoping_university_logo.png",
       "summary": "For excellence in academic performance during the master’s programme."
     },
     {
       "title": "Merit Scholarship",
       "awarder": "World Konkani Center, India",
+      "logo": "World_Konkani_Center_Logo.png",
       "summary": "Awarded during the bachelor’s programme, including interpersonal skills and communication development workshops."
     }
   ]
