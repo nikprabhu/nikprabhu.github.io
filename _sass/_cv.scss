@@ -241,3 +241,16 @@ div.cv-logo {
     object-fit: contain;
   }
 }
+
+/*****************************
+ * CV certificates (JSON resume)
+ *****************************/
+
+p.cv-certificate-meta {
+  font-size: 0.85rem;
+  margin-bottom: 0;
+
+  span.cv-certificate-sep {
+    margin: 0 0.35rem;
+  }
+}

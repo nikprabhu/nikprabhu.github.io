@@ -24,7 +24,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-🙏 Hello and welcome to my little corner of the internet.
+Hello and welcome to my little corner of the internet.
 
 Here you will find the parts of my professional journey that never quite fit into a formal CV: the stories and think-out-loud ideas behind my research and publications, and the curiosities that keep me engaged as a researcher.
 
@@ -36,4 +36,4 @@ My research interests lie in developing and using numerical tools to understand 
 
 I also enjoy digging into the mechanics behind material behavior while staying committed to keeping my work open and accessible so it can help push science forward. For the sake of reproducibility, you can access the computational workflows of my papers, which are archived on open access platforms.
 
-I hope this webpage gives you a better picture of what I do. Thanks for stopping by! 🙏
+I hope this webpage gives you a better picture of what I do. Thanks for stopping by!
